@@ -1,4 +1,4 @@
-# my-portfplio-
+# my-portfolio-
 A modern personal portfolio website to highlight my projects, technical skills, and journey as a CSE student.
 # 🌐 Lincy Portfolio Website
 
